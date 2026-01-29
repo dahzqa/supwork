@@ -1,0 +1,197 @@
+.box{
+    background-color: #fffce8;
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    height: 50vw;
+}
+.firstBox{
+    background-color: rgb(248,	228,119);
+    width: 20vw;
+    height: 20vw;
+    position: absolute;
+    top: 5vw;
+    left: 5vw;
+    transform: rotate(10deg);
+    cursor: pointer;
+    animation: moveBack 2s ease-in 1 forwards;
+}
+.newFirstBox{
+    background-color: rgb(236, 210, 61);
+    animation: moveForward 2s ease-in 1 forwards;
+}
+@keyframes moveForward{
+    0%{
+        width: 20vw;
+        height: 20vw;
+        transform: rotate(10deg);
+    }
+    100%{
+        width: 23vw;
+        height: 23vw;
+        transform: rotate(15deg);
+    }
+}
+
+@keyframes moveBack{
+    0%{
+        width: 23vw;
+        height: 23vw;
+        transform: rotate(15deg);
+    }
+    100%{
+        width: 20vw;
+        height: 20vw;
+        transform: rotate(10deg);
+    }
+}
+
+
+
+.secondBox{
+    background-color: rgb(223,	92,	68);
+    width: 7vw;
+    height: 30vw;
+    position: absolute;
+    top: 10vw;
+    left: 10vw;
+    transform: rotate(15deg);
+    cursor: pointer;
+    animation: redRedMove 2s ease-in 1 forwards;
+}
+.newSecondBox{
+    background-color: rgb(171, 26, 1);
+    animation: redMove 2s ease-in 1 forwards;
+}
+@keyframes redMove{
+    0%{
+        top: 10vw;
+        left: 10vw;
+        border-radius: 0%;
+    }
+    100%{
+        top: 15vw;
+        left: 15vw;
+        border-radius: 50%;
+    }
+}
+
+@keyframes redRedMove{
+    0%{
+        top: 15vw;
+        left: 15vw;
+        border-radius: 50%;
+    }
+    100%{
+        top: 10vw;
+        left: 10vw;
+        border-radius: 0%;
+    }
+}
+
+
+
+.thirdBox{
+    background-color: rgb(19, 38, 70);
+    width: 30vw;
+    height: 20vw;
+    position: absolute;
+    top: 15vw;
+    left: 15vw;
+    transform: rotate(-5deg);
+    cursor: pointer;
+    animation: blueBlueMove 3s ease-in 1 forwards;
+}
+.newThirdBox{
+    background-color: rgb(28, 69, 140);
+    animation: blueMove 3s ease-in 1 forwards;
+}
+@keyframes blueMove{
+    0%{
+        width: 30vw;
+        height: 20vw;
+    }
+    100%{
+        width: 45vw;
+        height: 30vw;
+    }
+}
+
+@keyframes blueBlueMove{
+    0%{
+        width: 45vw;
+        height: 30vw;
+    }
+    100%{
+        width: 30vw;
+        height: 20vw;
+    }
+}
+
+
+.fourthBox{
+    background-color: rgb(5, 8, 19);
+    width: 1vw;
+    height: 30vw;
+    position: absolute;
+    top: 2vw;
+    left: 22vw;
+    transform: rotate(5deg);
+    cursor: pointer;
+    animation: blackBlackMove 1s ease-in 1 forwards;
+}
+.newfourthBox{
+    background-color: rgb(47, 67, 102);
+    animation: blackMove 1s ease-in 1 forwards;
+}
+@keyframes blackMove{
+    0%{
+        transform: rotate(5deg);
+    }
+    100%{
+        transform: rotate(-5deg);
+    }
+}
+
+@keyframes blackBlackMove{
+    0%{
+        transform: rotate(-5deg);
+    }
+    100%{
+        transform: rotate(5deg);
+    }
+}
+
+
+.fifthBox{
+    background-color: rgb(5, 8, 19);
+    width: 2vw;
+    height: 40vw;
+    position: absolute;
+    top: 2vw;
+    left: 30vw;
+    transform: rotate(-1deg);
+    cursor: pointer;
+    animation: blackBlackMove1 1s ease-in 1 forwards;
+}
+.newfifthBox{
+    background-color: rgb(36, 44, 59);
+    animation: blackMove1 1s ease-in 1 forwards;
+}
+@keyframes blackMove1{
+    0%{
+        transform: rotate(-1deg);
+    }
+    100%{
+        transform: rotate(2deg);
+    }
+}
+
+@keyframes blackBlackMove1{
+    0%{
+        transform: rotate(2deg);
+    }
+    100%{
+        transform: rotate(-1deg);
+    }
+}
